@@ -1,32 +1,40 @@
-.lay{
+.lay {
     display: grid;
+    grid-template-columns: 200px 1fr; /* Sets sidebar to 200px and main to the rest */
     grid-template-areas: 
-    "header header header" 
-    "sidebar main main" 
-    "footer footer footer";
+        "header header" 
+        "sidebar main" 
+        "footer footer";
+    gap: 10px; /* Adds visible separation between your boxes */
 }
-.sidebar{
+
+.sidebar {
     grid-area: sidebar;
-    background: radial-gradient( circle,rgb(0, 110, 255),rgb(0, 117, 126));
-    padding-bottom: 250px;
-    padding-top: 250px;
+    background: radial-gradient(circle, rgb(0, 110, 255), rgb(0, 117, 126));
+    padding: 20px;
 }
-.main{
+
+.main {
     grid-area: main;
-    background:radial-gradient( circle,rgb(0, 110, 255),rgb(0, 117, 126));
+    background: radial-gradient(circle, rgb(0, 110, 255), rgb(0, 117, 126));
+    padding: 20px;
+    overflow-x: auto; /* Keeps the 960px iframe from breaking the layout on smaller screens */
 }
-.footer{
+
+.footer {
     grid-area: footer;
     background: linear-gradient(rgb(0, 80, 100), rgb(3, 107, 133));
-
     padding: 50px;
 }
-.header{
+
+.header {
     grid-area: header;
     background: linear-gradient(rgb(0, 80, 100), rgb(3, 107, 133));
     padding: 50px;
 }
-body{
-    text-align:center;
+
+body {
+    text-align: center;
     font-family: 'Courier New', Courier, monospace;
+    margin: 0; /* Removes default white border around the whole page */
 }
