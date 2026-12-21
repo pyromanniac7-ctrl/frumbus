@@ -1,0 +1,35 @@
+.lay{
+    display: grid;
+    grid-template-areas: 
+    "header header header" 
+    "sidebar main main" 
+    "footer footer footer";
+}
+.sidebar{
+    grid-area: sidebar;
+    background: radial-gradient( circle,rgb(0, 110, 255),rgb(0, 117, 126));
+    padding-bottom: 250px;
+    padding-top: 250px;
+}
+.main{
+    grid-area: main;
+    background:radial-gradient( circle,rgb(0, 110, 255),rgb(0, 117, 126));
+
+    padding-bottom: 250px;
+    padding-top: 250px;
+}
+.footer{
+    grid-area: footer;
+    background: linear-gradient(rgb(0, 80, 100), rgb(3, 107, 133));
+
+    padding: 50px;
+}
+.header{
+    grid-area: header;
+    background: linear-gradient(rgb(0, 80, 100), rgb(3, 107, 133));
+    padding: 50px;
+}
+body{
+    text-align:center;
+    font-family: 'Courier New', Courier, monospace;
+}

@@ -1,0 +1,26 @@
+body{
+    background-color:lightblue;
+    text-align:center;
+}
+h1{
+  font-family: 'Courier New', Courier, monospace;  
+}
+.a{
+    display:none;
+}
+input:valid ~ .a {
+      display: inline-block;
+}
+input{
+    border-style:ridge;
+    border-color:rgb(15, 175, 238);
+    border-width:5px;
+    border-radius:10px;
+}
+button{
+    border-style:ridge;
+    border-color:rgb(15, 175, 238);
+    border-width:5px;
+    background-color:rgb(101, 192, 228);
+    border-radius:10px;
+}
