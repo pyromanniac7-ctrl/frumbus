@@ -15,8 +15,7 @@
     grid-area: main;
     background:radial-gradient( circle,rgb(0, 110, 255),rgb(0, 117, 126));
 
-    padding-bottom: 250px;
-    padding-top: 250px;
+    padding: 250px;
 }
 .footer{
     grid-area: footer;
