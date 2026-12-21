@@ -12,8 +12,39 @@
 <div class="lay">
 <div class="header"><h1>GAMEFRUMBUS</h1></div>
 <div class="sidebar">sidebar</div>
-<div class="main"> <iframe name="easyXDM_id_xd_api_provider" id="easyXDM_id_xd_api_provider" src="https://slopegamefree.github.io/slope/null.html?https://cdn.y8.com/Xd/xd_handler.html?version=42&amp;xdm_e=https%3A%2F%2Fslopegamefree.github.io%2Fslope%2F&amp;xdm_c=id_xd_api&amp;xdm_p=4" frameborder="0" style="position: absolute; top: -2000px; left: 0px;"></iframe>
-<div class="footer"><h1>GAME FRUMBUS ALL RIGHTS RESERVED</h1></div>\
+<div class="main">
+    <iframe
+        src="https://y8.com"
+        scrolling="no"
+        allowfullscreen="true"
+        style="width: 960px; height: 641px; border: 0; margin: 0; padding: 0;"
+    ></iframe>
+
+    <!-- Put the fullscreen button and script right here -->
+    <div style="text-align: center; margin-top: 10px;">
+        <button onclick="openGame()">Play in Fullscreen</button>
+    </div>
+
+    <script>
+    function openGame() {
+        var win = window.open();
+        var url = "https://y8.com";
+        var iframe = win.document.createElement('iframe');
+        
+        win.document.body.style.margin = "0";
+        win.document.body.style.height = "100vh";
+        
+        iframe.style.width = "100%";
+        iframe.style.height = "100%";
+        iframe.style.border = "none";
+        iframe.src = url;
+        
+        win.document.body.appendChild(iframe);
+    }
+    </script>
+</div>
+<div class="footer"><h1>GAME FRUMBUS ALL RIGHTS RESERVED</h1></div>
 </div>
 </body>
 </html>
+
