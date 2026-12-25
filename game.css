@@ -5,7 +5,6 @@
         "header header" 
         "sidebar main" 
         "footer footer";
-    gap: 10px; /* Adds visible separation between your boxes */
 }
 
 .sidebar {
