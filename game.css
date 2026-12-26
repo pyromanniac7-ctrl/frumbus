@@ -43,4 +43,5 @@ body {
     height: 180px;
     width: 180px;
     aspect-ratio: 1 / 1; 
+    border-radius: 20px;
 }
