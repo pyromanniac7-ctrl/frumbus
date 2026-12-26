@@ -44,4 +44,9 @@ body {
     width: 180px;
     aspect-ratio: 1 / 1; 
     border-radius: 20px;
+    object-fit: cover;
+    transition: transform 0.2s ease-in-out;
+}
+.game-card img:hover{
+    transform: scale(1.05);
 }
