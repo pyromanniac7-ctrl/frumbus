@@ -1,4 +1,5 @@
 .lay {
+    text-align: center;
     display: grid;
     grid-template-columns: 200px 1fr;
     grid-template-rows: auto 1fr auto;
@@ -9,12 +10,14 @@
 }
 
 .sidebar {
+    text-align: center;
     grid-area: sidebar;
     background: radial-gradient(circle, rgb(0, 110, 255), rgb(0, 117, 126));
     padding: 20px;
 }
 
 .main {
+    text-align: center;
     grid-area: main;
     background: radial-gradient(circle, rgb(0, 110, 255), rgb(0, 117, 126));
     padding: 20px;
@@ -22,19 +25,20 @@
 }
 
 .footer {
+    text-align: center;
     grid-area: footer;
     background: linear-gradient(rgb(0, 80, 100), rgb(3, 107, 133));
     padding: 50px;
 }
 
 .header {
+    text-align: center;
     grid-area: header;
     background: linear-gradient(rgb(0, 80, 100), rgb(3, 107, 133));
     padding: 50px;
 }
 
 body {
-    text-align: center;
     font-family: 'Courier New', Courier, monospace;
     margin: 0; /* Removes default white border around the whole page */
     min-height: 100vh;
