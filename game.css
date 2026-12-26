@@ -1,5 +1,4 @@
 .lay {
-    text-align: center;
     display: grid;
     grid-template-columns: 200px 1fr;
     grid-template-rows: auto 1fr auto;
@@ -17,6 +16,7 @@
 }
 
 .main {
+    text-align: left;
     grid-area: main;
     background: radial-gradient(circle, rgb(0, 110, 255), rgb(0, 117, 126));
     padding: 20px;
