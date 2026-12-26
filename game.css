@@ -39,7 +39,7 @@ body {
     margin: 0; /* Removes default white border around the whole page */
     min-height: 100vh;
 }
-.game-card{
+.game-card img{
     height: 180px;
     width: 180px;
     aspect-ratio: 1 / 1; 
