@@ -39,3 +39,7 @@ body {
     margin: 0; /* Removes default white border around the whole page */
     min-height: 100vh;
 }
+.game-card{
+    height: 180px;
+    width: 180px;
+}
