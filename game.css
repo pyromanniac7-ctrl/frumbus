@@ -17,7 +17,6 @@
 }
 
 .main {
-    text-align: center;
     grid-area: main;
     background: radial-gradient(circle, rgb(0, 110, 255), rgb(0, 117, 126));
     padding: 20px;
