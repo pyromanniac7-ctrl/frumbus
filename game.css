@@ -1,6 +1,7 @@
 .lay {
     display: grid;
-    grid-template-columns: 200px 1fr; /* Sets sidebar to 200px and main to the rest */
+    grid-template-columns: 200px 1fr;
+    grid-template-rows: auto 1fr auto;
     grid-template-areas: 
         "header header" 
         "sidebar main" 
@@ -36,4 +37,5 @@ body {
     text-align: center;
     font-family: 'Courier New', Courier, monospace;
     margin: 0; /* Removes default white border around the whole page */
+    min-height: 100vh;
 }
