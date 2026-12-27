@@ -54,3 +54,6 @@ body {
 .game-card img:hover{
     transform: scale(1.05);
 }
+iframe{
+    text-align: center;
+}
