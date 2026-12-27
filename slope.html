@@ -31,15 +31,22 @@
         var win = window.open();
         var url = "https://slopegamefree.github.io/slope/";
         var iframe = win.document.createElement('iframe');
+        var link = win.document.createElement('a');
+
         
         win.document.body.style.margin = "0";
         win.document.body.style.height = "100vh";
+        win.document.body.appendChild(link)
         
         iframe.style.width = "100%";
         iframe.style.height = "100%";
         iframe.style.border = "none";
         iframe.src = url;
-        
+        link.style.position = "fixed"
+        link.style.top = "10px"
+        link.style.zIndex = "9999"
+        link.href = "https://pyromanniac7-ctrl.github.io/frumbus/index.html"
+        link.textContent = "Back to Math";
         win.document.body.appendChild(iframe);
     }
     </script>
