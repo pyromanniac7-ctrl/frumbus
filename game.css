@@ -57,3 +57,10 @@ body {
 iframe{
     text-align: center;
 }
+.master {
+    text-align: center;
+    grid-area: main;
+    background: radial-gradient(circle, rgb(0, 110, 255), rgb(0, 117, 126));
+    padding: 20px;
+    overflow-x: auto; /* Keeps the 960px iframe from breaking the layout on smaller screens */
+}
