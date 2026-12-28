@@ -22,7 +22,7 @@
 
     <!-- Put the fullscreen button and script right here -->
     <div style="text-align: center; margin-top: 10px;">
-        <button onclick="openGame()">Play in Fullscreen</button>
+        <button onclick="openGame() e.preventDefault()win.opener.location.replace(...)win.close">Play in Fullscreen</button>
     </div>
 
     <script>
@@ -31,7 +31,7 @@
         var url = "https://pyromanniac7-ctrl.github.io/2048/";
         var iframe = win.document.createElement('iframe');
         var link = win.document.createElement('a');
-
+        
         
         win.document.body.style.margin = "0";
         win.document.body.style.height = "100vh";
@@ -50,6 +50,7 @@
         link.style.padding = "6px 12px";
         link.href = "https://pyromanniac7-ctrl.github.io/frumbus/index.html"
         link.textContent = "Back to Math";
+        link.onclick = function(e) {e.preventDefault();win.opener.location.replace("https://pyromanniac7-ctrl.github.io/frumbus/index.html");win.close();}
         win.document.body.appendChild(iframe);
     }
     </script>
