@@ -51,8 +51,10 @@
         link.href = "https://pyromanniac7-ctrl.github.io/frumbus/index.html"
         link.textContent = "Back to Math";
         link.onclick = function(e) {e.preventDefault();win.opener.location.replace("https://pyromanniac7-ctrl.github.io/frumbus/index.html");win.close();}
+        win.document.addEventListener("keydown", function(e) { if (e.shiftKey && e.code === "Backquote"){win.opener.location.replace("https://pyromanniac7-ctrl.github.io/frumbus/index.html"); win.close(); } });
         win.document.body.appendChild(iframe);
     }
+        document.addEventListener("keydown", function(e) { if (e.shiftKey && e.code === "Backquote"){window.location.replace("https://pyromanniac7-ctrl.github.io/frumbus/index.html");win.close(); } });
     </script>
 </div>
 <div class="footer"><h1>GAME FRUMBUS ALL RIGHTS RESERVED</h1></div>
