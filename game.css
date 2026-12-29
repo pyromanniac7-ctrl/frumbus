@@ -80,4 +80,8 @@ iframe{
 }
 .sidebar a.pnic{
     background-color: red;
+    transition: background-color 0.2s, transform 0.15s;
+}
+.sidebar a.pnic:hover{
+    background-color: rgba(139, 0, 0, 0.5);
 }
