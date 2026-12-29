@@ -79,5 +79,5 @@ iframe{
     overflow-x: auto; /* Keeps the 960px iframe from breaking the layout on smaller screens */
 }
 .sidebar a.pnic{
-    b
+    background-color: red;
 }
